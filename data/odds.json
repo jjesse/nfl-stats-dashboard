@@ -1099,6 +1099,223 @@
           "source": "The Odds API (draftkings)"
         }
       ]
+    },
+    {
+      "season": 2026,
+      "week": 13,
+      "fetchedAt": "2026-12-03T18:07:56.734Z",
+      "games": [
+        {
+          "espnId": "401873096",
+          "oddsId": "06e52a676b516186989e3b181a37c8a7",
+          "home": "LAR",
+          "away": "KC",
+          "kickoff": "2026-12-04T01:15:00Z",
+          "favorite": "KC",
+          "spread": -1.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -103,
+            "away": -115
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873098",
+          "oddsId": "c94419ba8fb818fc36a5b21b526aab75",
+          "home": "ATL",
+          "away": "DET",
+          "kickoff": "2026-12-06T18:00:00Z",
+          "favorite": "DET",
+          "spread": -5.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 202,
+            "away": -245
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873100",
+          "oddsId": "0236f9aa68d65ea03bd1ca025b749c20",
+          "home": "CHI",
+          "away": "JAX",
+          "kickoff": "2026-12-06T18:00:00Z",
+          "favorite": "CHI",
+          "spread": -3,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -165,
+            "away": 139
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873097",
+          "oddsId": "b447fab53534af892f98a74eae26c1c6",
+          "home": "CLE",
+          "away": "CIN",
+          "kickoff": "2026-12-06T18:00:00Z",
+          "favorite": "CIN",
+          "spread": -7,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 282,
+            "away": -352
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873099",
+          "oddsId": "1ccb61b811b7aae4270df22a67e6459f",
+          "home": "NO",
+          "away": "GB",
+          "kickoff": "2026-12-06T18:00:00Z",
+          "favorite": "GB",
+          "spread": -5.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 228,
+            "away": -279
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873101",
+          "oddsId": "f8a92363386bd337975650879086cca6",
+          "home": "TB",
+          "away": "LAC",
+          "kickoff": "2026-12-06T18:00:00Z",
+          "favorite": "TB",
+          "spread": -6,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -297,
+            "away": 242
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873095",
+          "oddsId": "a5495c3360b3bb13da76ba23a675c9ef",
+          "home": "NYG",
+          "away": "SF",
+          "kickoff": "2026-12-06T18:00:00Z",
+          "favorite": "SF",
+          "spread": -6.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 239,
+            "away": -293
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873102",
+          "oddsId": "ae3429e95ee704c7fd001cade20072d0",
+          "home": "TEN",
+          "away": "WSH",
+          "kickoff": "2026-12-06T18:00:00Z",
+          "favorite": "WSH",
+          "spread": -3.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 173,
+            "away": -207
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873104",
+          "oddsId": "f4897f48a5351881280f7598bd826408",
+          "home": "ARI",
+          "away": "PHI",
+          "kickoff": "2026-12-06T21:05:00Z",
+          "favorite": "PHI",
+          "spread": -4.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 183,
+            "away": -220
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873103",
+          "oddsId": "9a55467e1cd6310ae2af20d8154612e1",
+          "home": "DEN",
+          "away": "MIA",
+          "kickoff": "2026-12-06T21:05:00Z",
+          "favorite": "DEN",
+          "spread": -16.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -1380,
+            "away": 820
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873105",
+          "oddsId": "4116dbff75ab7957b69c2152f204b74d",
+          "home": "NE",
+          "away": "BUF",
+          "kickoff": "2026-12-06T21:25:00Z",
+          "favorite": "BUF",
+          "spread": -8.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 374,
+            "away": -486
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873106",
+          "oddsId": "c186c605febd6370b292469c9151cfb3",
+          "home": "MIN",
+          "away": "CAR",
+          "kickoff": "2026-12-06T21:25:00Z",
+          "favorite": "MIN",
+          "spread": -7,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -323,
+            "away": 261
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873107",
+          "oddsId": "26bf8e165d2d273ed0772a355f07ab16",
+          "home": "PIT",
+          "away": "HOU",
+          "kickoff": "2026-12-07T01:20:00Z",
+          "favorite": "HOU",
+          "spread": -2.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 115,
+            "away": -134
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873108",
+          "oddsId": "0db4646c964ecdff19957373fe707546",
+          "home": "SEA",
+          "away": "DAL",
+          "kickoff": "2026-12-08T01:15:00Z",
+          "favorite": "SEA",
+          "spread": -6.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -289,
+            "away": 236
+          },
+          "source": "The Odds API (draftkings)"
+        }
+      ]
     }
   ]
 }
