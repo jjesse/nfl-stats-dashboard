@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-08T11:09:18.345Z",
+  "generatedAt": "2026-12-15T11:10:23.467Z",
   "categories": {
     "passingYards": {
       "label": "Passing Yards",
@@ -9,31 +9,31 @@
           "rank": 1,
           "name": "Joe Burrow",
           "team": "CIN",
-          "value": 3542
+          "value": 3759
         },
         {
           "rank": 2,
-          "name": "Dak Prescott",
-          "team": "DAL",
-          "value": 3533
+          "name": "Jordan Love",
+          "team": "GB",
+          "value": 3662
         },
         {
           "rank": 3,
-          "name": "Jordan Love",
-          "team": "GB",
-          "value": 3380
+          "name": "Kirk Cousins",
+          "team": "MIN",
+          "value": 3616
         },
         {
           "rank": 4,
-          "name": "Kirk Cousins",
-          "team": "MIN",
-          "value": 3350
+          "name": "Jared Goff",
+          "team": "DET",
+          "value": 3573
         },
         {
           "rank": 5,
-          "name": "Jared Goff",
-          "team": "DET",
-          "value": 3287
+          "name": "Dak Prescott",
+          "team": "DAL",
+          "value": 3533
         }
       ]
     },
@@ -50,25 +50,25 @@
           "rank": 2,
           "name": "James Cook III",
           "team": "BUF",
-          "value": 1230
+          "value": 1326
         },
         {
           "rank": 3,
-          "name": "Bucky Irving",
-          "team": "TB",
-          "value": 1122
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "value": 1254
         },
         {
           "rank": 4,
-          "name": "Bijan Robinson",
-          "team": "ATL",
-          "value": 1120
+          "name": "Bucky Irving",
+          "team": "TB",
+          "value": 1170
         },
         {
           "rank": 5,
-          "name": "Chuba Hubbard",
-          "team": "CAR",
-          "value": 1080
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "value": 1151
         }
       ]
     },
@@ -79,7 +79,7 @@
           "rank": 1,
           "name": "Jaxon Smith-Njigba",
           "team": "SEA",
-          "value": 1377
+          "value": 1548
         },
         {
           "rank": 2,
@@ -91,19 +91,19 @@
           "rank": 3,
           "name": "Ja'Marr Chase",
           "team": "CIN",
-          "value": 1096
+          "value": 1176
         },
         {
           "rank": 4,
-          "name": "Christian Watson",
-          "team": "GB",
-          "value": 1084
+          "name": "Chris Olave",
+          "team": "NO",
+          "value": 1150
         },
         {
           "rank": 5,
-          "name": "Matthew Golden",
+          "name": "Christian Watson",
           "team": "GB",
-          "value": 1028
+          "value": 1132
         }
       ]
     },
@@ -118,27 +118,27 @@
         },
         {
           "rank": 2,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "value": 17
+        },
+        {
+          "rank": 3,
           "name": "Christian McCaffrey",
           "team": "SF",
           "value": 16
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "Javonte Williams",
           "team": "DAL",
           "value": 15
         },
         {
-          "rank": 4,
-          "name": "Chuba Hubbard",
-          "team": "CAR",
-          "value": 14
-        },
-        {
           "rank": 5,
-          "name": "Bucky Irving",
-          "team": "TB",
-          "value": 12
+          "name": "James Cook III",
+          "team": "BUF",
+          "value": 14
         }
       ]
     },
@@ -149,24 +149,24 @@
           "rank": 1,
           "name": "Boye Mafe",
           "team": "CIN",
-          "value": 12.5
+          "value": 13.5
         },
         {
           "rank": 2,
+          "name": "David Bailey",
+          "team": "NYJ",
+          "value": 12.5
+        },
+        {
+          "rank": 3,
           "name": "Greg Rousseau",
           "team": "BUF",
           "value": 12
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "Will Anderson Jr.",
           "team": "HOU",
-          "value": 11.5
-        },
-        {
-          "rank": 4,
-          "name": "David Bailey",
-          "team": "NYJ",
           "value": 11.5
         },
         {
@@ -184,7 +184,7 @@
           "rank": 1,
           "name": "Xavier McKinney",
           "team": "GB",
-          "value": 7
+          "value": 8
         },
         {
           "rank": 2,
@@ -223,27 +223,27 @@
         },
         {
           "rank": 2,
+          "name": "Brock Purdy",
+          "team": "SF",
+          "value": 29
+        },
+        {
+          "rank": 3,
           "name": "Dak Prescott",
           "team": "DAL",
           "value": 28
         },
         {
-          "rank": 3,
-          "name": "Brock Purdy",
-          "team": "SF",
+          "rank": 4,
+          "name": "Jordan Love",
+          "team": "GB",
           "value": 27
         },
         {
-          "rank": 4,
-          "name": "C.J. Stroud",
-          "team": "HOU",
-          "value": 25
-        },
-        {
           "rank": 5,
-          "name": "Kirk Cousins",
-          "team": "MIN",
-          "value": 25
+          "name": "Bryce Young",
+          "team": "CAR",
+          "value": 26
         }
       ]
     },
@@ -260,25 +260,25 @@
           "rank": 2,
           "name": "Chuba Hubbard",
           "team": "CAR",
-          "value": 12
+          "value": 15
         },
         {
           "rank": 3,
           "name": "James Cook III",
           "team": "BUF",
-          "value": 12
+          "value": 13
         },
         {
           "rank": 4,
-          "name": "Javonte Williams",
-          "team": "DAL",
+          "name": "Derrick Henry",
+          "team": "BAL",
           "value": 12
         },
         {
           "rank": 5,
-          "name": "Christian McCaffrey",
-          "team": "SF",
-          "value": 11
+          "name": "Javonte Williams",
+          "team": "DAL",
+          "value": 12
         }
       ]
     },
@@ -301,19 +301,19 @@
           "rank": 3,
           "name": "Jaxon Smith-Njigba",
           "team": "SEA",
-          "value": 88
+          "value": 95
         },
         {
           "rank": 4,
           "name": "Amon-Ra St. Brown",
           "team": "DET",
-          "value": 83
+          "value": 93
         },
         {
           "rank": 5,
           "name": "Ja'Marr Chase",
           "team": "CIN",
-          "value": 82
+          "value": 89
         }
       ]
     },
@@ -324,31 +324,31 @@
           "rank": 1,
           "name": "Alex Singleton",
           "team": "DEN",
-          "value": 137
+          "value": 149
         },
         {
           "rank": 2,
           "name": "Nakobe Dean",
           "team": "LV",
-          "value": 129
+          "value": 139
         },
         {
           "rank": 3,
-          "name": "Carson Schwesinger",
-          "team": "CLE",
-          "value": 120
+          "name": "Nick Bolton",
+          "team": "KC",
+          "value": 128
         },
         {
           "rank": 4,
-          "name": "Nick Bolton",
-          "team": "KC",
-          "value": 119
+          "name": "Ernest Jones IV",
+          "team": "SEA",
+          "value": 123
         },
         {
           "rank": 5,
-          "name": "Ernest Jones IV",
-          "team": "SEA",
-          "value": 115
+          "name": "Anthony Hill Jr.",
+          "team": "TEN",
+          "value": 122
         }
       ]
     },
@@ -359,31 +359,31 @@
           "rank": 1,
           "name": "Jason Sanders",
           "team": "NYJ",
-          "value": 30
+          "value": 35
         },
         {
           "rank": 2,
-          "name": "Tyler Bass",
-          "team": "BUF",
-          "value": 27
+          "name": "Ka'imi Fairbairn",
+          "team": "HOU",
+          "value": 29
         },
         {
           "rank": 3,
-          "name": "Chad Ryland",
-          "team": "ARI",
-          "value": 27
+          "name": "Matt Gay",
+          "team": "LV",
+          "value": 29
         },
         {
           "rank": 4,
-          "name": "Spencer Shrader",
-          "team": "IND",
-          "value": 27
+          "name": "Drew Stevens",
+          "team": "WSH",
+          "value": 29
         },
         {
           "rank": 5,
-          "name": "Will Reichard",
-          "team": "MIN",
-          "value": 27
+          "name": "Chris Boswell",
+          "team": "PIT",
+          "value": 29
         }
       ]
     },
@@ -392,33 +392,33 @@
       "leaders": [
         {
           "rank": 1,
-          "name": "Jahmyr Gibbs",
-          "team": "DET",
-          "value": 114
+          "name": "Jason Sanders",
+          "team": "NYJ",
+          "value": 124
         },
         {
           "rank": 2,
-          "name": "Tyler Bass",
-          "team": "BUF",
-          "value": 114
+          "name": "Cam Little",
+          "team": "JAX",
+          "value": 120
         },
         {
           "rank": 3,
-          "name": "Cam Little",
-          "team": "JAX",
-          "value": 111
+          "name": "Ka'imi Fairbairn",
+          "team": "HOU",
+          "value": 118
         },
         {
           "rank": 4,
-          "name": "Jason Sanders",
-          "team": "NYJ",
-          "value": 108
+          "name": "Tyler Bass",
+          "team": "BUF",
+          "value": 118
         },
         {
           "rank": 5,
-          "name": "Ka'imi Fairbairn",
-          "team": "HOU",
-          "value": 105
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "value": 114
         }
       ]
     }
