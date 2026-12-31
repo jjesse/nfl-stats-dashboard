@@ -2042,6 +2042,253 @@
           "source": "The Odds API (draftkings)"
         }
       ]
+    },
+    {
+      "season": 2026,
+      "week": 17,
+      "fetchedAt": "2026-12-31T18:05:17.520Z",
+      "games": [
+        {
+          "espnId": "401873156",
+          "oddsId": "be268ce293cf4fad1c0c867a3ca4c257",
+          "home": "CIN",
+          "away": "BAL",
+          "kickoff": "2027-01-01T01:16:00Z",
+          "favorite": "CIN",
+          "spread": -10.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -589,
+            "away": 440
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873160",
+          "oddsId": "c96a3e9e40569b4ed5a546dff131c61d",
+          "home": "JAX",
+          "away": "WSH",
+          "kickoff": "2027-01-02T21:31:00Z",
+          "favorite": "JAX",
+          "spread": -6.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -311,
+            "away": 252
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873158",
+          "oddsId": "67d842cb73300ef923959105698b63bb",
+          "home": "LAC",
+          "away": "KC",
+          "kickoff": "2027-01-03T01:01:00Z",
+          "favorite": "KC",
+          "spread": -7.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 317,
+            "away": -402
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873164",
+          "oddsId": "e5dd9cc3fd5452d55c250949e946743d",
+          "home": "ATL",
+          "away": "NO",
+          "kickoff": "2027-01-03T18:01:00Z",
+          "favorite": "NO",
+          "spread": -2.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 112,
+            "away": -132
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873161",
+          "oddsId": "d9a186d988a3ede2a33e504f4890fe52",
+          "home": "MIA",
+          "away": "BUF",
+          "kickoff": "2027-01-03T18:01:00Z",
+          "favorite": "BUF",
+          "spread": -16.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 940,
+            "away": -1700
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873167",
+          "oddsId": "b009f04b4f61b264a5163157c3439dc1",
+          "home": "CAR",
+          "away": "SEA",
+          "kickoff": "2027-01-03T18:01:00Z",
+          "favorite": "SEA",
+          "spread": -3.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 159,
+            "away": -190
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873162",
+          "oddsId": "f2e03f9b857485bb13211ee0f5eb5935",
+          "home": "CLE",
+          "away": "IND",
+          "kickoff": "2027-01-03T18:01:00Z",
+          "favorite": "CLE",
+          "spread": -6.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -300,
+            "away": 244
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873165",
+          "oddsId": "c8945d476449633912cf51a346ac98ca",
+          "home": "DAL",
+          "away": "NYG",
+          "kickoff": "2027-01-03T18:01:00Z",
+          "favorite": "DAL",
+          "spread": -3,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -163,
+            "away": 137
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873159",
+          "oddsId": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+          "home": "TB",
+          "away": "LAR",
+          "kickoff": "2027-01-03T18:01:00Z",
+          "favorite": "LAR",
+          "spread": -3.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 164,
+            "away": -195
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873163",
+          "oddsId": "bfe51fa0034c9d22a69ffd80e2d717f5",
+          "home": "NYJ",
+          "away": "MIN",
+          "kickoff": "2027-01-03T18:01:00Z",
+          "favorite": "MIN",
+          "spread": -4.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 168,
+            "away": -201
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873166",
+          "oddsId": "d0ffa5ed13cbd7610f9176041464404a",
+          "home": "TEN",
+          "away": "PIT",
+          "kickoff": "2027-01-03T18:01:00Z",
+          "favorite": "PIT",
+          "spread": -2.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 124,
+            "away": -146
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873168",
+          "oddsId": "08abdb683fcb6d77f66baed136f47283",
+          "home": "ARI",
+          "away": "LV",
+          "kickoff": "2027-01-03T21:06:00Z",
+          "favorite": "LV",
+          "spread": -5.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 208,
+            "away": -252
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873169",
+          "oddsId": "12089441cea51add4694cdde98b4a5b7",
+          "home": "CHI",
+          "away": "DET",
+          "kickoff": "2027-01-03T21:26:00Z",
+          "favorite": "CHI",
+          "spread": -5.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -239,
+            "away": 198
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873170",
+          "oddsId": "e7820b1226edbb1ef1fddce6b20f963d",
+          "home": "SF",
+          "away": "PHI",
+          "kickoff": "2027-01-03T21:26:00Z",
+          "favorite": "SF",
+          "spread": -16.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -1800,
+            "away": 980
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873157",
+          "oddsId": "f62dba1e231083f489c391271a1f171c",
+          "home": "NE",
+          "away": "DEN",
+          "kickoff": "2027-01-04T01:21:00Z",
+          "favorite": "DEN",
+          "spread": -2.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": 120,
+            "away": -142
+          },
+          "source": "The Odds API (draftkings)"
+        },
+        {
+          "espnId": "401873171",
+          "oddsId": "37bc346543da471e067b695b862ccfe9",
+          "home": "GB",
+          "away": "HOU",
+          "kickoff": "2027-01-05T01:16:00Z",
+          "favorite": "GB",
+          "spread": -3.5,
+          "coinFlip": false,
+          "moneyline": {
+            "home": -174,
+            "away": 146
+          },
+          "source": "The Odds API (draftkings)"
+        }
+      ]
     }
   ]
 }
