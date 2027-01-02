@@ -1265,7 +1265,8 @@ select:focus {
 }
 
 #mock-draft-controls[hidden],
-#mock-draft-tabs[hidden] {
+#mock-draft-tabs[hidden],
+#mock-draft-error[hidden] {
     display: none;
 }
 

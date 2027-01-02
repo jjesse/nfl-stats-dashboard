@@ -281,6 +281,13 @@
         return selectDefaultVersion(finals);
     }
 
+    function candidateDraftYears(now = new Date()) {
+        const newest = Math.max(now.getFullYear() + 1, 2027);
+        const years = [];
+        for (let year = newest; year >= 2027; year--) years.push(year);
+        return years;
+    }
+
     return {
         ALL_TEAMS,
         TEAM_NAMES,
@@ -296,6 +303,7 @@
         scoreAccuracy,
         picksByTeam,
         hasActualPicks,
-        finalVersion
+        finalVersion,
+        candidateDraftYears
     };
 });

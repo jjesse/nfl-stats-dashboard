@@ -12,7 +12,8 @@ const {
     selectDefaultVersion,
     scoreAccuracy,
     picksByTeam,
-    hasActualPicks
+    hasActualPicks,
+    candidateDraftYears
 } = require('./mock-draft.js');
 
 function pick(n, team, player, extra = {}) {
@@ -226,16 +227,24 @@ test('hasActualPicks is false for missing or empty actual data', () => {
     assert.strictEqual(hasActualPicks({ picks: [pick(1, 'MIA', 'A')] }), true);
 });
 
-test('seeded 2027 mock draft file validates and uses the official Jan 2 version', () => {
-    const data = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'mock-draft', '2027.json'), 'utf8'));
-    assert.deepStrictEqual(validateMockDraft(data), []);
-    assert.ok(data.versions.some(version => version.id === '2027-01-02'));
-    assert.strictEqual(data.versions[0].id, '2027-01-02');
-    assert.strictEqual(data.versions[0].picks[15].school, 'Miami (FL)');
-    assert.strictEqual(data.versions[0].picks[0].reason, 'Top need at 1-14; insiders and markets (Kalshi 60%) point to a QB');
+test('candidateDraftYears searches newest year first', () => {
+    assert.deepStrictEqual(candidateDraftYears(new Date('2027-01-02T00:00:00Z')), [2028, 2027]);
+    assert.deepStrictEqual(candidateDraftYears(new Date('2028-03-01T00:00:00Z')), [2029, 2028, 2027]);
+    assert.deepStrictEqual(candidateDraftYears(new Date('2026-12-01T00:00:00Z')), [2027]);
 });
 
-test('seeded 2027 actual draft file validates', () => {
+test('seeded 2027 mock draft file validates and keeps the official Jan 2 version', () => {
+    const data = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'mock-draft', '2027.json'), 'utf8'));
+    assert.deepStrictEqual(validateMockDraft(data), []);
+    const jan2 = data.versions.find(version => version.id === '2027-01-02');
+    assert.ok(jan2, 'January 2 version must remain in the versions array');
+    assert.strictEqual(jan2.picks[15].school, 'Miami (FL)');
+    assert.strictEqual(jan2.picks[0].reason, 'Top need at 1-14; insiders and markets (Kalshi 60%) point to a QB');
+});
+
+test('seeded 2027 actual draft file validates whether picks are empty or complete', () => {
     const data = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'mock-draft', '2027-actual.json'), 'utf8'));
     assert.deepStrictEqual(validateActualDraft(data), []);
+    assert.ok(Array.isArray(data.picks));
+    assert.ok(data.picks.length === 0 || data.picks.length === 32);
 });

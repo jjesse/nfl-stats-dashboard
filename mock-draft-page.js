@@ -13,30 +13,34 @@ function mockDraftEscape(value) {
         .replace(/'/g, '&#39;');
 }
 
-async function fetchJsonOrNull(url) {
+async function fetchJsonResult(url) {
     try {
         const response = await fetch(url);
-        if (!response.ok) return null;
-        return await response.json();
+        if (response.status === 404) return { status: 'missing', data: null };
+        if (!response.ok) return { status: 'unavailable', data: null };
+        try {
+            return { status: 'ok', data: await response.json() };
+        } catch (error) {
+            console.warn(`Invalid JSON in ${url}:`, error.message);
+            return { status: 'invalid', data: null };
+        }
     } catch (error) {
         console.warn(`Could not load ${url}:`, error.message);
-        return null;
+        return { status: 'unavailable', data: null };
     }
 }
 
 async function loadLatestMockDraftFiles() {
-    const currentYear = new Date().getFullYear();
-    const years = [];
-    if (currentYear + 1 >= 2027) years.push(currentYear + 1);
-    if (currentYear >= 2027) years.push(currentYear);
-    for (let year = currentYear - 1; year >= 2027; year--) years.push(year);
-    if (!years.includes(2027)) years.push(2027);
+    const MD = window.MockDraft;
+    const years = MD && typeof MD.candidateDraftYears === 'function'
+        ? MD.candidateDraftYears()
+        : [2027];
 
     for (const year of years) {
-        const data = await fetchJsonOrNull(`data/mock-draft/${year}.json`);
-        if (data) {
-            const actual = await fetchJsonOrNull(`data/mock-draft/${year}-actual.json`);
-            return { year, data, actual };
+        const mock = await fetchJsonResult(`data/mock-draft/${year}.json`);
+        if (mock.status === 'ok' && mock.data) {
+            const actual = await fetchJsonResult(`data/mock-draft/${year}-actual.json`);
+            return { year, data: mock.data, actual };
         }
     }
     return null;
@@ -135,18 +139,45 @@ function resultClass(result) {
     return 'mock-draft-result-miss';
 }
 
-function renderAccuracy(mockData, actual) {
+function actualResultsState(actualResult, MD) {
+    if (!actualResult || actualResult.status === 'missing' || actualResult.status === 'unavailable') {
+        return { kind: 'unavailable', actual: null, message: 'Actual draft results could not be loaded.' };
+    }
+    if (actualResult.status === 'invalid') {
+        return { kind: 'unavailable', actual: null, message: 'Actual draft results file is not valid JSON.' };
+    }
+    const problems = MD.validateActualDraft(actualResult.data);
+    if (problems.length) {
+        return { kind: 'unavailable', actual: null, message: `Actual draft results could not be used: ${problems[0]}` };
+    }
+    if (!MD.hasActualPicks(actualResult.data)) {
+        return { kind: 'empty', actual: actualResult.data, message: '' };
+    }
+    return { kind: 'ready', actual: actualResult.data, message: '' };
+}
+
+function renderAccuracy(mockData, actualState) {
     const root = document.getElementById('mock-draft-accuracy');
     if (!root) return;
     const MD = window.MockDraft;
 
-    if (!MD.hasActualPicks(actual)) {
+    if (!actualState || actualState.kind === 'unavailable') {
+        root.innerHTML = `<div class="mock-draft-message">
+            <h4>Actual results unavailable</h4>
+            <p>${mockDraftEscape((actualState && actualState.message) || 'Actual draft results could not be loaded.')} The projected board is still shown.</p>
+        </div>`;
+        return;
+    }
+
+    if (actualState.kind === 'empty') {
         root.innerHTML = `<div class="mock-draft-message">
             <h4>Results after the April 22-24 draft</h4>
             <p>Accuracy is scored after the real first round is written to the actual-results file. Check back once the draft is complete.</p>
         </div>`;
         return;
     }
+
+    const actual = actualState.actual;
 
     const scoredVersion = MD.finalVersion(mockData && mockData.versions);
     if (!scoredVersion) {
@@ -275,28 +306,19 @@ async function populateMockDraftPage() {
     if (controls) controls.hidden = false;
     if (tabs) tabs.hidden = false;
 
-    const actualProblems = loaded.actual ? MD.validateActualDraft(loaded.actual) : [];
-    const actual = loaded.actual && actualProblems.length === 0 ? loaded.actual : null;
-    const actualUnavailable = !loaded.actual || actualProblems.length > 0;
+    const actualState = actualResultsState(loaded.actual, MD);
 
     const render = () => {
         const version = versions.find(v => v.id === select.value) || defaultVersion;
         if (status) {
-            const actualNote = actualUnavailable
-                ? 'Actual draft results are unavailable: the results file is missing or invalid.'
-                : MD.hasActualPicks(actual)
-                    ? 'Actual first-round results are available.'
-                    : 'Actual results will appear after the April 22-24 draft.';
+            let actualNote = 'Actual results will appear after the April 22-24 draft.';
+            if (actualState.kind === 'ready') actualNote = 'Actual first-round results are available.';
+            if (actualState.kind === 'unavailable') actualNote = actualState.message;
             status.textContent = `${version.label} · ${version.author} · published ${version.published}. ${actualNote}`;
         }
         renderBoard(version);
-        renderTeams(version, MD.hasActualPicks(actual) ? actual : null);
-        if (actualUnavailable) {
-            const accuracy = document.getElementById('mock-draft-accuracy');
-            if (accuracy) accuracy.innerHTML = '<div class="mock-draft-message"><h4>Actual draft results unavailable</h4><p>The actual-results file is missing or invalid.</p></div>';
-        } else {
-            renderAccuracy(loaded.data, actual);
-        }
+        renderTeams(version, actualState.kind === 'ready' ? actualState.actual : null);
+        renderAccuracy(loaded.data, actualState);
     };
 
     if (select) select.addEventListener('change', render);
