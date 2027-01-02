@@ -72,9 +72,7 @@ function getCurrentNFLWeek(seasonYear = getCurrentNFLSeason()) {
     if (typeof getDefaultScheduleWeek === 'function' && Array.isArray(window.__NFL_SCHEDULE__)) {
         return getDefaultScheduleWeek(window.__NFL_SCHEDULE__, new Date(), seasonYear);
     }
-    // Until schedule.json is loaded, keep Week 1 rather than a fixed Sept 4 offset
-    // that can jump to Week 18 while Week 17 games are still unplayed.
-    console.log(`Current NFL week fallback for ${seasonYear}: 1`);
+    // The schedule page replaces this after loading data/schedule.json.
     return 1;
 }
 
