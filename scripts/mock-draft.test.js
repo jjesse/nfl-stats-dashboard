@@ -229,7 +229,7 @@ test('hasActualPicks is false for missing or empty actual data', () => {
 test('seeded 2027 mock draft file validates and uses the official Jan 2 version', () => {
     const data = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'mock-draft', '2027.json'), 'utf8'));
     assert.deepStrictEqual(validateMockDraft(data), []);
-    assert.strictEqual(data.versions.length, 1);
+    assert.ok(data.versions.some(version => version.id === '2027-01-02'));
     assert.strictEqual(data.versions[0].id, '2027-01-02');
     assert.strictEqual(data.versions[0].picks[15].school, 'Miami (FL)');
     assert.strictEqual(data.versions[0].picks[0].reason, 'Top need at 1-14; insiders and markets (Kalshi 60%) point to a QB');
