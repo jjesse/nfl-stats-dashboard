@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-29T11:08:32.912Z",
+  "generatedAt": "2027-01-02T17:58:19.618Z",
   "kickers": [
     {
       "rank": 1,
@@ -196,6 +196,22 @@
     },
     {
       "rank": 13,
+      "name": "Evan McPherson",
+      "team": "CIN",
+      "position": "PK",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360234.png",
+      "games": 16,
+      "fgm": 28,
+      "fga": 30,
+      "fgPct": 93.3,
+      "long": 58,
+      "fgm50": 12,
+      "xpm": 51,
+      "xpa": 52,
+      "points": 135
+    },
+    {
+      "rank": 14,
       "name": "Wil Lutz",
       "team": "DEN",
       "position": "PK",
@@ -211,7 +227,7 @@
       "points": 115
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Jason Myers",
       "team": "SEA",
       "position": "PK",
@@ -227,7 +243,7 @@
       "points": 115
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Cameron Dicker",
       "team": "LAC",
       "position": "PK",
@@ -243,7 +259,7 @@
       "points": 104
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Joey Slye",
       "team": "TEN",
       "position": "PK",
@@ -257,22 +273,6 @@
       "xpm": 28,
       "xpa": 28,
       "points": 106
-    },
-    {
-      "rank": 17,
-      "name": "Evan McPherson",
-      "team": "CIN",
-      "position": "PK",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360234.png",
-      "games": 15,
-      "fgm": 25,
-      "fga": 26,
-      "fgPct": 96.2,
-      "long": 58,
-      "fgm50": 10,
-      "xpm": 47,
-      "xpa": 48,
-      "points": 122
     },
     {
       "rank": 18,
@@ -388,19 +388,19 @@
     },
     {
       "rank": 25,
-      "name": "Daniel Carlson",
-      "team": "MIA",
+      "name": "Tyler Loop",
+      "team": "BAL",
       "position": "PK",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051909.png",
-      "games": 13,
-      "fgm": 19,
-      "fga": 24,
-      "fgPct": 79.2,
-      "long": 58,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4697745.png",
+      "games": 11,
+      "fgm": 21,
+      "fga": 25,
+      "fgPct": 84,
+      "long": 64,
       "fgm50": 6,
-      "xpm": 22,
+      "xpm": 24,
       "xpa": 24,
-      "points": 79
+      "points": 87
     }
   ],
   "punters": [
@@ -601,21 +601,6 @@
     },
     {
       "rank": 14,
-      "name": "Ryan Eckley",
-      "team": "BAL",
-      "position": "P",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5084956.png",
-      "games": 15,
-      "punts": 73,
-      "yards": 3465,
-      "avg": 47.5,
-      "netAvg": 41,
-      "long": 65,
-      "inside20": 28,
-      "touchbacks": 7
-    },
-    {
-      "rank": 15,
       "name": "Jack Fox",
       "team": "DET",
       "position": "P",
@@ -630,7 +615,7 @@
       "touchbacks": 7
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "JK Scott",
       "team": "LAC",
       "position": "P",
@@ -643,6 +628,21 @@
       "long": 65,
       "inside20": 26,
       "touchbacks": 5
+    },
+    {
+      "rank": 16,
+      "name": "Ryan Eckley",
+      "team": "BAL",
+      "position": "P",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5084956.png",
+      "games": 16,
+      "punts": 74,
+      "yards": 3499,
+      "avg": 47.3,
+      "netAvg": 40.9,
+      "long": 65,
+      "inside20": 28,
+      "touchbacks": 7
     },
     {
       "rank": 17,
@@ -676,21 +676,6 @@
     },
     {
       "rank": 19,
-      "name": "Ryan Rehkow",
-      "team": "CIN",
-      "position": "P",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608820.png",
-      "games": 15,
-      "punts": 47,
-      "yards": 2221,
-      "avg": 47.3,
-      "netAvg": 42,
-      "long": 79,
-      "inside20": 25,
-      "touchbacks": 4
-    },
-    {
-      "rank": 20,
       "name": "Sam Martin",
       "team": "CAR",
       "position": "P",
@@ -705,7 +690,7 @@
       "touchbacks": 5
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Cameron Johnston",
       "team": "PIT",
       "position": "P",
@@ -718,6 +703,21 @@
       "long": 62,
       "inside20": 30,
       "touchbacks": 4
+    },
+    {
+      "rank": 21,
+      "name": "Ryan Rehkow",
+      "team": "CIN",
+      "position": "P",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608820.png",
+      "games": 16,
+      "punts": 49,
+      "yards": 2309,
+      "avg": 47.1,
+      "netAvg": 41.6,
+      "long": 79,
+      "inside20": 26,
+      "touchbacks": 5
     },
     {
       "rank": 22,
@@ -787,17 +787,17 @@
       "team": "CIN",
       "position": "WR",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4384852.png",
-      "games": 15,
-      "kr": 50,
-      "krYards": 1297,
-      "krAvg": 25.9,
+      "games": 16,
+      "kr": 58,
+      "krYards": 1520,
+      "krAvg": 26.2,
       "krLong": 81,
       "pr": 20,
       "prYards": 162,
       "prAvg": 8.1,
       "prLong": 31,
       "tds": 0,
-      "totalYards": 1459
+      "totalYards": 1682
     },
     {
       "rank": 2,
@@ -873,6 +873,24 @@
     },
     {
       "rank": 6,
+      "name": "Devin Duvernay",
+      "team": "BAL",
+      "position": "WR",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039050.png",
+      "games": 15,
+      "kr": 42,
+      "krYards": 1046,
+      "krAvg": 24.9,
+      "krLong": 40,
+      "pr": 19,
+      "prYards": 171,
+      "prAvg": 9,
+      "prLong": 24,
+      "tds": 0,
+      "totalYards": 1217
+    },
+    {
+      "rank": 7,
       "name": "Dylan Laube",
       "team": "LV",
       "position": "RB",
@@ -890,7 +908,7 @@
       "totalYards": 1172
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "Zavion Thomas",
       "team": "CHI",
       "position": "WR",
@@ -908,7 +926,7 @@
       "totalYards": 1115
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Nikko Remigio",
       "team": "HOU",
       "position": "WR",
@@ -926,7 +944,7 @@
       "totalYards": 1109
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Rashid Shaheed",
       "team": "SEA",
       "position": "WR",
@@ -944,7 +962,7 @@
       "totalYards": 1054
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Jaylen Wright",
       "team": "MIA",
       "position": "RB",
@@ -960,24 +978,6 @@
       "prLong": 0,
       "tds": 0,
       "totalYards": 1032
-    },
-    {
-      "rank": 11,
-      "name": "Devin Duvernay",
-      "team": "BAL",
-      "position": "WR",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039050.png",
-      "games": 14,
-      "kr": 34,
-      "krYards": 859,
-      "krAvg": 25.3,
-      "krLong": 40,
-      "pr": 19,
-      "prYards": 171,
-      "prAvg": 9,
-      "prLong": 24,
-      "tds": 0,
-      "totalYards": 1030
     },
     {
       "rank": 12,

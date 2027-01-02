@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-29T11:08:31.409Z",
+  "generatedAt": "2027-01-02T17:58:18.478Z",
   "tackles": [
     {
       "rank": 1,
@@ -204,6 +204,26 @@
     },
     {
       "rank": 11,
+      "name": "Roquan Smith",
+      "team": "BAL",
+      "position": "LB",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915189.png",
+      "games": 16,
+      "totalTackles": 133,
+      "soloTackles": 52,
+      "assistTackles": 81,
+      "tacklesForLoss": 3,
+      "sacks": 2.5,
+      "interceptions": 1,
+      "interceptionYards": 1,
+      "interceptionTouchdowns": 0,
+      "passesDefended": 4,
+      "forcedFumbles": 2,
+      "fumblesRecovered": 0,
+      "tacklesPerGame": 8.3
+    },
+    {
+      "rank": 12,
       "name": "Arvell Reese",
       "team": "NYG",
       "position": "LB",
@@ -223,7 +243,7 @@
       "tacklesPerGame": 8.7
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Fred Warner",
       "team": "SF",
       "position": "LB",
@@ -243,7 +263,7 @@
       "tacklesPerGame": 8.7
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Drue Tranquill",
       "team": "KC",
       "position": "LB",
@@ -263,7 +283,7 @@
       "tacklesPerGame": 8.5
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Jamien Sherwood",
       "team": "NYJ",
       "position": "LB",
@@ -280,26 +300,6 @@
       "passesDefended": 4,
       "forcedFumbles": 3,
       "fumblesRecovered": 1,
-      "tacklesPerGame": 8.3
-    },
-    {
-      "rank": 15,
-      "name": "Roquan Smith",
-      "team": "BAL",
-      "position": "LB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915189.png",
-      "games": 15,
-      "totalTackles": 124,
-      "soloTackles": 48,
-      "assistTackles": 76,
-      "tacklesForLoss": 3,
-      "sacks": 2.5,
-      "interceptions": 1,
-      "interceptionYards": 1,
-      "interceptionTouchdowns": 0,
-      "passesDefended": 4,
-      "forcedFumbles": 2,
-      "fumblesRecovered": 0,
       "tacklesPerGame": 8.3
     },
     {
@@ -344,6 +344,26 @@
     },
     {
       "rank": 18,
+      "name": "Barrett Carter",
+      "team": "CIN",
+      "position": "LB",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431519.png",
+      "games": 16,
+      "totalTackles": 122,
+      "soloTackles": 52,
+      "assistTackles": 70,
+      "tacklesForLoss": 6,
+      "sacks": 1.5,
+      "interceptions": 1,
+      "interceptionYards": 6,
+      "interceptionTouchdowns": 0,
+      "passesDefended": 5,
+      "forcedFumbles": 2,
+      "fumblesRecovered": 0,
+      "tacklesPerGame": 7.6
+    },
+    {
+      "rank": 19,
       "name": "Carson Schwesinger",
       "team": "CLE",
       "position": "LB",
@@ -361,26 +381,6 @@
       "forcedFumbles": 3,
       "fumblesRecovered": 0,
       "tacklesPerGame": 10
-    },
-    {
-      "rank": 19,
-      "name": "Barrett Carter",
-      "team": "CIN",
-      "position": "LB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431519.png",
-      "games": 15,
-      "totalTackles": 117,
-      "soloTackles": 49,
-      "assistTackles": 68,
-      "tacklesForLoss": 6,
-      "sacks": 1.5,
-      "interceptions": 1,
-      "interceptionYards": 6,
-      "interceptionTouchdowns": 0,
-      "passesDefended": 5,
-      "forcedFumbles": 2,
-      "fumblesRecovered": 0,
-      "tacklesPerGame": 7.8
     },
     {
       "rank": 20,
@@ -506,6 +506,26 @@
   "sacks": [
     {
       "rank": 1,
+      "name": "Boye Mafe",
+      "team": "CIN",
+      "position": "DE",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240754.png",
+      "games": 16,
+      "totalTackles": 55,
+      "soloTackles": 37,
+      "assistTackles": 18,
+      "tacklesForLoss": 16,
+      "sacks": 14.5,
+      "interceptions": 0,
+      "interceptionYards": 0,
+      "interceptionTouchdowns": 0,
+      "passesDefended": 3,
+      "forcedFumbles": 2,
+      "fumblesRecovered": 1,
+      "tacklesPerGame": 3.4
+    },
+    {
+      "rank": 2,
       "name": "T.J. Watt",
       "team": "PIT",
       "position": "LB",
@@ -523,26 +543,6 @@
       "forcedFumbles": 2,
       "fumblesRecovered": 2,
       "tacklesPerGame": 2.9
-    },
-    {
-      "rank": 2,
-      "name": "Boye Mafe",
-      "team": "CIN",
-      "position": "DE",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240754.png",
-      "games": 15,
-      "totalTackles": 50,
-      "soloTackles": 34,
-      "assistTackles": 16,
-      "tacklesForLoss": 15,
-      "sacks": 13.5,
-      "interceptions": 0,
-      "interceptionYards": 0,
-      "interceptionTouchdowns": 0,
-      "passesDefended": 3,
-      "forcedFumbles": 2,
-      "fumblesRecovered": 1,
-      "tacklesPerGame": 3.3
     },
     {
       "rank": 3,
@@ -906,6 +906,26 @@
     },
     {
       "rank": 21,
+      "name": "Dexter Lawrence II",
+      "team": "CIN",
+      "position": "DT",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035483.png",
+      "games": 16,
+      "totalTackles": 47,
+      "soloTackles": 29,
+      "assistTackles": 18,
+      "tacklesForLoss": 15,
+      "sacks": 8,
+      "interceptions": 0,
+      "interceptionYards": 0,
+      "interceptionTouchdowns": 0,
+      "passesDefended": 1,
+      "forcedFumbles": 1,
+      "fumblesRecovered": 2,
+      "tacklesPerGame": 2.9
+    },
+    {
+      "rank": 22,
       "name": "Lukas Van Ness",
       "team": "GB",
       "position": "DE",
@@ -925,15 +945,15 @@
       "tacklesPerGame": 3.8
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Jalen Carter",
       "team": "PHI",
       "position": "DT",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685759.png",
       "games": 15,
-      "totalTackles": 46,
+      "totalTackles": 47,
       "soloTackles": 26,
-      "assistTackles": 20,
+      "assistTackles": 21,
       "tacklesForLoss": 10,
       "sacks": 8,
       "interceptions": 1,
@@ -945,7 +965,7 @@
       "tacklesPerGame": 3.1
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Nik Bonitto",
       "team": "DEN",
       "position": "LB",
@@ -965,7 +985,7 @@
       "tacklesPerGame": 2.3
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Adetomiwa Adebawore",
       "team": "IND",
       "position": "DT",
@@ -983,26 +1003,6 @@
       "forcedFumbles": 0,
       "fumblesRecovered": 1,
       "tacklesPerGame": 2.7
-    },
-    {
-      "rank": 25,
-      "name": "Nolan Smith Jr.",
-      "team": "PHI",
-      "position": "LB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426331.png",
-      "games": 14,
-      "totalTackles": 37,
-      "soloTackles": 18,
-      "assistTackles": 19,
-      "tacklesForLoss": 9,
-      "sacks": 8,
-      "interceptions": 0,
-      "interceptionYards": 0,
-      "interceptionTouchdowns": 0,
-      "passesDefended": 1,
-      "forcedFumbles": 1,
-      "fumblesRecovered": 1,
-      "tacklesPerGame": 2.6
     }
   ],
   "interceptions": [
@@ -1032,10 +1032,10 @@
       "team": "CIN",
       "position": "S",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567098.png",
-      "games": 15,
-      "totalTackles": 85,
-      "soloTackles": 57,
-      "assistTackles": 28,
+      "games": 16,
+      "totalTackles": 92,
+      "soloTackles": 59,
+      "assistTackles": 33,
       "tacklesForLoss": 4,
       "sacks": 1,
       "interceptions": 6,
@@ -1044,7 +1044,7 @@
       "passesDefended": 14,
       "forcedFumbles": 1,
       "fumblesRecovered": 0,
-      "tacklesPerGame": 5.7
+      "tacklesPerGame": 5.8
     },
     {
       "rank": 3,
@@ -1093,9 +1093,9 @@
       "position": "S",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035661.png",
       "games": 15,
-      "totalTackles": 71,
+      "totalTackles": 70,
       "soloTackles": 39,
-      "assistTackles": 32,
+      "assistTackles": 31,
       "tacklesForLoss": 0,
       "sacks": 0,
       "interceptions": 5,
@@ -1301,7 +1301,7 @@
       "interceptions": 4,
       "interceptionYards": 34,
       "interceptionTouchdowns": 0,
-      "passesDefended": 18,
+      "passesDefended": 19,
       "forcedFumbles": 2,
       "fumblesRecovered": 2,
       "tacklesPerGame": 3.8
@@ -1492,10 +1492,10 @@
       "team": "CIN",
       "position": "S",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4247726.png",
-      "games": 14,
-      "totalTackles": 86,
+      "games": 15,
+      "totalTackles": 87,
       "soloTackles": 56,
-      "assistTackles": 30,
+      "assistTackles": 31,
       "tacklesForLoss": 0,
       "sacks": 0.5,
       "interceptions": 3,
@@ -1504,7 +1504,7 @@
       "passesDefended": 5,
       "forcedFumbles": 2,
       "fumblesRecovered": 1,
-      "tacklesPerGame": 6.1
+      "tacklesPerGame": 5.8
     }
   ],
   "forcedFumbles": [
@@ -1535,9 +1535,9 @@
       "position": "DT",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685759.png",
       "games": 15,
-      "totalTackles": 46,
+      "totalTackles": 47,
       "soloTackles": 26,
-      "assistTackles": 20,
+      "assistTackles": 21,
       "tacklesForLoss": 10,
       "sacks": 8,
       "interceptions": 1,
@@ -1935,8 +1935,8 @@
       "position": "CB",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239694.png",
       "games": 12,
-      "totalTackles": 76,
-      "soloTackles": 54,
+      "totalTackles": 75,
+      "soloTackles": 53,
       "assistTackles": 22,
       "tacklesForLoss": 5,
       "sacks": 0,
@@ -2012,6 +2012,26 @@
   "passesDefended": [
     {
       "rank": 1,
+      "name": "Denzel Ward",
+      "team": "CLE",
+      "position": "CB",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915535.png",
+      "games": 15,
+      "totalTackles": 57,
+      "soloTackles": 35,
+      "assistTackles": 22,
+      "tacklesForLoss": 1,
+      "sacks": 0,
+      "interceptions": 4,
+      "interceptionYards": 34,
+      "interceptionTouchdowns": 0,
+      "passesDefended": 19,
+      "forcedFumbles": 2,
+      "fumblesRecovered": 2,
+      "tacklesPerGame": 3.8
+    },
+    {
+      "rank": 2,
       "name": "Nohl Williams",
       "team": "KC",
       "position": "CB",
@@ -2029,26 +2049,6 @@
       "forcedFumbles": 0,
       "fumblesRecovered": 0,
       "tacklesPerGame": 4.1
-    },
-    {
-      "rank": 2,
-      "name": "Denzel Ward",
-      "team": "CLE",
-      "position": "CB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915535.png",
-      "games": 15,
-      "totalTackles": 57,
-      "soloTackles": 35,
-      "assistTackles": 22,
-      "tacklesForLoss": 1,
-      "sacks": 0,
-      "interceptions": 4,
-      "interceptionYards": 34,
-      "interceptionTouchdowns": 0,
-      "passesDefended": 18,
-      "forcedFumbles": 2,
-      "fumblesRecovered": 2,
-      "tacklesPerGame": 3.8
     },
     {
       "rank": 3,
@@ -2256,10 +2256,10 @@
       "team": "CIN",
       "position": "S",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567098.png",
-      "games": 15,
-      "totalTackles": 85,
-      "soloTackles": 57,
-      "assistTackles": 28,
+      "games": 16,
+      "totalTackles": 92,
+      "soloTackles": 59,
+      "assistTackles": 33,
       "tacklesForLoss": 4,
       "sacks": 1,
       "interceptions": 6,
@@ -2268,7 +2268,7 @@
       "passesDefended": 14,
       "forcedFumbles": 1,
       "fumblesRecovered": 0,
-      "tacklesPerGame": 5.7
+      "tacklesPerGame": 5.8
     },
     {
       "rank": 14,
@@ -2312,6 +2312,26 @@
     },
     {
       "rank": 16,
+      "name": "T.J. Tampa Jr.",
+      "team": "BAL",
+      "position": "CB",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575483.png",
+      "games": 10,
+      "totalTackles": 43,
+      "soloTackles": 25,
+      "assistTackles": 18,
+      "tacklesForLoss": 2,
+      "sacks": 0,
+      "interceptions": 1,
+      "interceptionYards": 0,
+      "interceptionTouchdowns": 0,
+      "passesDefended": 14,
+      "forcedFumbles": 2,
+      "fumblesRecovered": 2,
+      "tacklesPerGame": 4.3
+    },
+    {
+      "rank": 17,
       "name": "Amani Hooker",
       "team": "BUF",
       "position": "S",
@@ -2331,7 +2351,7 @@
       "tacklesPerGame": 5.4
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Marcus Jones",
       "team": "NE",
       "position": "CB",
@@ -2351,7 +2371,7 @@
       "tacklesPerGame": 4.7
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Riley Moss",
       "team": "DEN",
       "position": "CB",
@@ -2371,14 +2391,14 @@
       "tacklesPerGame": 3.4
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Amik Robertson",
       "team": "WSH",
       "position": "CB",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239694.png",
       "games": 12,
-      "totalTackles": 76,
-      "soloTackles": 54,
+      "totalTackles": 75,
+      "soloTackles": 53,
       "assistTackles": 22,
       "tacklesForLoss": 5,
       "sacks": 0,
@@ -2391,7 +2411,7 @@
       "tacklesPerGame": 6.3
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "George Karlaftis",
       "team": "KC",
       "position": "DE",
@@ -2411,7 +2431,7 @@
       "tacklesPerGame": 3.5
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Dax Hill",
       "team": "CIN",
       "position": "CB",
@@ -2431,7 +2451,7 @@
       "tacklesPerGame": 4.3
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Cam Hart",
       "team": "LAC",
       "position": "CB",
@@ -2451,7 +2471,7 @@
       "tacklesPerGame": 4.1
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Montaric Brown",
       "team": "JAX",
       "position": "CB",
@@ -2471,7 +2491,7 @@
       "tacklesPerGame": 3.3
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Rasul Douglas",
       "team": "WSH",
       "position": "CB",
@@ -2489,26 +2509,6 @@
       "forcedFumbles": 0,
       "fumblesRecovered": 0,
       "tacklesPerGame": 3.3
-    },
-    {
-      "rank": 25,
-      "name": "Zyon McCollum",
-      "team": "TB",
-      "position": "CB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4250392.png",
-      "games": 15,
-      "totalTackles": 61,
-      "soloTackles": 46,
-      "assistTackles": 15,
-      "tacklesForLoss": 3,
-      "sacks": 0,
-      "interceptions": 4,
-      "interceptionYards": 18,
-      "interceptionTouchdowns": 0,
-      "passesDefended": 12,
-      "forcedFumbles": 0,
-      "fumblesRecovered": 2,
-      "tacklesPerGame": 4.1
     }
   ]
 }

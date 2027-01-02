@@ -1,21 +1,21 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-29T11:08:33.909Z",
+  "generatedAt": "2027-01-02T17:58:20.517Z",
   "categories": {
     "passingYards": {
       "label": "Passing Yards",
       "leaders": [
         {
           "rank": 1,
-          "name": "Jordan Love",
-          "team": "GB",
-          "value": 4147
+          "name": "Joe Burrow",
+          "team": "CIN",
+          "value": 4543
         },
         {
           "rank": 2,
-          "name": "Joe Burrow",
-          "team": "CIN",
-          "value": 4133
+          "name": "Jordan Love",
+          "team": "GB",
+          "value": 4147
         },
         {
           "rank": 3,
@@ -83,21 +83,21 @@
         },
         {
           "rank": 2,
+          "name": "Ja'Marr Chase",
+          "team": "CIN",
+          "value": 1512
+        },
+        {
+          "rank": 3,
           "name": "CeeDee Lamb",
           "team": "DAL",
           "value": 1434
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "Chris Olave",
           "team": "NO",
           "value": 1333
-        },
-        {
-          "rank": 4,
-          "name": "Ja'Marr Chase",
-          "team": "CIN",
-          "value": 1327
         },
         {
           "rank": 5,
@@ -130,15 +130,15 @@
         },
         {
           "rank": 4,
-          "name": "Jaxon Smith-Njigba",
-          "team": "SEA",
+          "name": "Derrick Henry",
+          "team": "BAL",
           "value": 16
         },
         {
           "rank": 5,
-          "name": "D'Andre Swift",
-          "team": "CHI",
-          "value": 15
+          "name": "Jaxon Smith-Njigba",
+          "team": "SEA",
+          "value": 16
         }
       ]
     },
@@ -147,14 +147,14 @@
       "leaders": [
         {
           "rank": 1,
-          "name": "T.J. Watt",
-          "team": "PIT",
-          "value": 13.5
+          "name": "Boye Mafe",
+          "team": "CIN",
+          "value": 14.5
         },
         {
           "rank": 2,
-          "name": "Boye Mafe",
-          "team": "CIN",
+          "name": "T.J. Watt",
+          "team": "PIT",
           "value": 13.5
         },
         {
@@ -219,7 +219,7 @@
           "rank": 1,
           "name": "Joe Burrow",
           "team": "CIN",
-          "value": 36
+          "value": 40
         },
         {
           "rank": 2,
@@ -264,15 +264,15 @@
         },
         {
           "rank": 3,
-          "name": "D'Andre Swift",
-          "team": "CHI",
-          "value": 14
+          "name": "Derrick Henry",
+          "team": "BAL",
+          "value": 15
         },
         {
           "rank": 4,
-          "name": "Derrick Henry",
-          "team": "BAL",
-          "value": 13
+          "name": "D'Andre Swift",
+          "team": "CHI",
+          "value": 14
         },
         {
           "rank": 5,
@@ -287,27 +287,27 @@
       "leaders": [
         {
           "rank": 1,
+          "name": "Ja'Marr Chase",
+          "team": "CIN",
+          "value": 115
+        },
+        {
+          "rank": 2,
           "name": "Jaxon Smith-Njigba",
           "team": "SEA",
           "value": 109
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "CeeDee Lamb",
           "team": "DAL",
           "value": 106
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "Trey McBride",
           "team": "ARI",
           "value": 104
-        },
-        {
-          "rank": 4,
-          "name": "Ja'Marr Chase",
-          "team": "CIN",
-          "value": 103
         },
         {
           "rank": 5,
@@ -410,15 +410,15 @@
         },
         {
           "rank": 4,
-          "name": "Matt Gay",
-          "team": "LV",
+          "name": "Evan McPherson",
+          "team": "CIN",
           "value": 135
         },
         {
           "rank": 5,
-          "name": "Tyler Bass",
-          "team": "BUF",
-          "value": 132
+          "name": "Matt Gay",
+          "team": "LV",
+          "value": 135
         }
       ]
     }

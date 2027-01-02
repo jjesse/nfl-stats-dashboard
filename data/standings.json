@@ -53,14 +53,14 @@
     {
       "team": "Cincinnati Bengals",
       "abbreviation": "CIN",
-      "wins": 10,
+      "wins": 11,
       "losses": 5,
       "ties": 0,
-      "winPct": "0.667",
-      "pointsScored": 418,
-      "pointsAllowed": 339,
-      "differential": 79,
-      "streak": "W1"
+      "winPct": "0.688",
+      "pointsScored": 455,
+      "pointsAllowed": 369,
+      "differential": 86,
+      "streak": "W2"
     },
     {
       "team": "Cleveland Browns",
@@ -90,13 +90,13 @@
       "team": "Baltimore Ravens",
       "abbreviation": "BAL",
       "wins": 5,
-      "losses": 9,
+      "losses": 10,
       "ties": 1,
-      "winPct": "0.333",
-      "pointsScored": 333,
-      "pointsAllowed": 386,
-      "differential": -53,
-      "streak": "W1"
+      "winPct": "0.313",
+      "pointsScored": 363,
+      "pointsAllowed": 423,
+      "differential": -60,
+      "streak": "L1"
     }
   ],
   "afc-south": [

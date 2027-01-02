@@ -2,6 +2,19 @@
   "qb": [
     {
       "rank": 1,
+      "name": "Joe Burrow",
+      "team": "CIN",
+      "games": 16,
+      "completions": 412,
+      "attempts": 595,
+      "compPct": "69.2%",
+      "yards": 4543,
+      "tds": 40,
+      "ints": 8,
+      "rating": "108.4"
+    },
+    {
+      "rank": 2,
       "name": "Jordan Love",
       "team": "GB",
       "games": 15,
@@ -12,19 +25,6 @@
       "tds": 31,
       "ints": 12,
       "rating": "97.2"
-    },
-    {
-      "rank": 2,
-      "name": "Joe Burrow",
-      "team": "CIN",
-      "games": 15,
-      "completions": 376,
-      "attempts": 536,
-      "compPct": "70.1%",
-      "yards": 4133,
-      "tds": 36,
-      "ints": 8,
-      "rating": "108.8"
     },
     {
       "rank": 3,
@@ -132,6 +132,19 @@
     },
     {
       "rank": 11,
+      "name": "Jacoby Brissett",
+      "team": "BAL",
+      "games": 16,
+      "completions": 350,
+      "attempts": 547,
+      "compPct": "64.0%",
+      "yards": 3615,
+      "tds": 17,
+      "ints": 12,
+      "rating": "84.2"
+    },
+    {
+      "rank": 12,
       "name": "Matthew Stafford",
       "team": "LAR",
       "games": 15,
@@ -144,7 +157,7 @@
       "rating": "87.6"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Bo Nix",
       "team": "DEN",
       "games": 15,
@@ -157,7 +170,7 @@
       "rating": "85.8"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Trevor Lawrence",
       "team": "JAX",
       "games": 15,
@@ -168,19 +181,6 @@
       "tds": 25,
       "ints": 12,
       "rating": "94.5"
-    },
-    {
-      "rank": 14,
-      "name": "Jacoby Brissett",
-      "team": "BAL",
-      "games": 15,
-      "completions": 327,
-      "attempts": 516,
-      "compPct": "63.4%",
-      "yards": 3287,
-      "tds": 16,
-      "ints": 12,
-      "rating": "82.1"
     },
     {
       "rank": 15,
@@ -212,6 +212,19 @@
     },
     {
       "rank": 2,
+      "name": "Ja'Marr Chase",
+      "team": "CIN",
+      "games": 16,
+      "receptions": 115,
+      "targets": 172,
+      "yards": 1512,
+      "avg": "13.1",
+      "tds": 12,
+      "long": 53,
+      "ypg": "94.5"
+    },
+    {
+      "rank": 3,
       "name": "CeeDee Lamb",
       "team": "DAL",
       "games": 15,
@@ -224,7 +237,7 @@
       "ypg": "95.6"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "Chris Olave",
       "team": "NO",
       "games": 15,
@@ -235,19 +248,6 @@
       "tds": 5,
       "long": 65,
       "ypg": "88.9"
-    },
-    {
-      "rank": 4,
-      "name": "Ja'Marr Chase",
-      "team": "CIN",
-      "games": 15,
-      "receptions": 103,
-      "targets": 153,
-      "yards": 1327,
-      "avg": "12.9",
-      "tds": 9,
-      "long": 53,
-      "ypg": "88.5"
     },
     {
       "rank": 5,
@@ -303,6 +303,19 @@
     },
     {
       "rank": 9,
+      "name": "Zay Flowers",
+      "team": "BAL",
+      "games": 16,
+      "receptions": 84,
+      "targets": 131,
+      "yards": 1222,
+      "avg": "14.5",
+      "tds": 5,
+      "long": 75,
+      "ypg": "81.5"
+    },
+    {
+      "rank": 10,
       "name": "Drake London",
       "team": "ATL",
       "games": 15,
@@ -315,20 +328,20 @@
       "ypg": "80.2"
     },
     {
-      "rank": 10,
-      "name": "Zay Flowers",
-      "team": "BAL",
-      "games": 15,
-      "receptions": 77,
-      "targets": 120,
-      "yards": 1102,
-      "avg": "14.3",
-      "tds": 5,
-      "long": 75,
-      "ypg": "78.7"
+      "rank": 11,
+      "name": "Tee Higgins",
+      "team": "CIN",
+      "games": 16,
+      "receptions": 72,
+      "targets": 105,
+      "yards": 1118,
+      "avg": "15.5",
+      "tds": 9,
+      "long": 44,
+      "ypg": "79.9"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "George Pickens",
       "team": "DAL",
       "games": 15,
@@ -341,7 +354,7 @@
       "ypg": "75.2"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Malik Nabers",
       "team": "NYG",
       "games": 15,
@@ -354,7 +367,7 @@
       "ypg": "69.7"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Justin Jefferson",
       "team": "MIN",
       "games": 15,
@@ -367,7 +380,7 @@
       "ypg": "74.4"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Garrett Wilson",
       "team": "NYJ",
       "games": 15,
@@ -378,19 +391,6 @@
       "tds": 5,
       "long": 50,
       "ypg": "72.5"
-    },
-    {
-      "rank": 15,
-      "name": "Tee Higgins",
-      "team": "CIN",
-      "games": 15,
-      "receptions": 65,
-      "targets": 92,
-      "yards": 1012,
-      "avg": "15.6",
-      "tds": 9,
-      "long": 44,
-      "ypg": "77.8"
     }
   ],
   "rushers": [
@@ -513,6 +513,19 @@
     },
     {
       "rank": 10,
+      "name": "Derrick Henry",
+      "team": "BAL",
+      "games": 16,
+      "attempts": 276,
+      "yards": 1075,
+      "avg": "3.9",
+      "tds": 15,
+      "long": 32,
+      "ypg": "67.2",
+      "fumbles": 2
+    },
+    {
+      "rank": 11,
       "name": "Braelon Allen",
       "team": "NYJ",
       "games": 15,
@@ -525,7 +538,7 @@
       "fumbles": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Javonte Williams",
       "team": "DAL",
       "games": 15,
@@ -536,19 +549,6 @@
       "long": 34,
       "ypg": "66.6",
       "fumbles": 3
-    },
-    {
-      "rank": 12,
-      "name": "Derrick Henry",
-      "team": "BAL",
-      "games": 15,
-      "attempts": 260,
-      "yards": 966,
-      "avg": "3.7",
-      "tds": 13,
-      "long": 32,
-      "ypg": "64.4",
-      "fumbles": 2
     },
     {
       "rank": 13,

@@ -73,6 +73,18 @@
   },
   {
     "rank": 7,
+    "team": "Cincinnati Bengals",
+    "abbreviation": "CIN",
+    "wins": 11,
+    "losses": 5,
+    "ties": 0,
+    "winPct": "0.688",
+    "pointsScored": 455,
+    "pointsAllowed": 369,
+    "differential": 86
+  },
+  {
+    "rank": 8,
     "team": "Seattle Seahawks",
     "abbreviation": "SEA",
     "wins": 10,
@@ -84,7 +96,7 @@
     "differential": 114
   },
   {
-    "rank": 8,
+    "rank": 9,
     "team": "Kansas City Chiefs",
     "abbreviation": "KC",
     "wins": 10,
@@ -94,18 +106,6 @@
     "pointsScored": 358,
     "pointsAllowed": 248,
     "differential": 110
-  },
-  {
-    "rank": 9,
-    "team": "Cincinnati Bengals",
-    "abbreviation": "CIN",
-    "wins": 10,
-    "losses": 5,
-    "ties": 0,
-    "winPct": "0.667",
-    "pointsScored": 418,
-    "pointsAllowed": 339,
-    "differential": 79
   },
   {
     "rank": 10,
@@ -292,12 +292,12 @@
     "team": "Baltimore Ravens",
     "abbreviation": "BAL",
     "wins": 5,
-    "losses": 9,
+    "losses": 10,
     "ties": 1,
-    "winPct": "0.333",
-    "pointsScored": 333,
-    "pointsAllowed": 386,
-    "differential": -53
+    "winPct": "0.313",
+    "pointsScored": 363,
+    "pointsAllowed": 423,
+    "differential": -60
   },
   {
     "rank": 26,
