@@ -27,8 +27,8 @@ async function fetchJsonOrNull(url) {
 async function loadLatestMockDraftFiles() {
     const currentYear = new Date().getFullYear();
     const years = [];
+    if (currentYear + 1 >= 2027) years.push(currentYear + 1);
     if (currentYear >= 2027) years.push(currentYear);
-    if (currentYear + 1 >= 2027 && currentYear + 1 !== currentYear) years.push(currentYear + 1);
     for (let year = currentYear - 1; year >= 2027; year--) years.push(year);
     if (!years.includes(2027)) years.push(2027);
 
