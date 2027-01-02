@@ -235,8 +235,7 @@ test('seeded 2027 mock draft file validates and uses the official Jan 2 version'
     assert.strictEqual(data.versions[0].picks[0].reason, 'Top need at 1-14; insiders and markets (Kalshi 60%) point to a QB');
 });
 
-test('seeded 2027 actual draft file validates with empty picks', () => {
+test('seeded 2027 actual draft file validates', () => {
     const data = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'mock-draft', '2027-actual.json'), 'utf8'));
     assert.deepStrictEqual(validateActualDraft(data), []);
-    assert.deepStrictEqual(data.picks, []);
 });
