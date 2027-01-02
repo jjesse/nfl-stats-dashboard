@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFL Stats Dashboard - Mock Draft</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header with navigation -->
+    <header>
+        <div class="container">
+            <h1>NFL Stats Dashboard</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="predictions.html">Predictions</a></li>
+                    <li><a href="standings.html">Standings</a></li>
+                    <li><a href="team-stats.html">Team Stats</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">Player Stats</a>
+                        <div class="dropdown-content">
+                            <a href="qb-leaders.html">Quarterbacks Leaders</a>
+                            <a href="receiver-leaders.html">Receivers Leaders</a>
+                            <a href="rushing-leaders.html">Rushing Leaders</a>
+                            <a href="defensive-leaders.html">Defensive Leaders</a>
+                            <a href="special-teams.html">Special Teams</a>
+                        </div>
+                    </li>
+                    <li><a href="league-leaders.html">League Leaders</a></li>
+                    <li><a href="playoff-picture.html">Playoff Picture</a></li>
+                    <li><a href="mock-draft.html" class="active">Mock Draft</a></li>
+                    <li><a href="archive.html">Archive</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main content area -->
+    <main class="container">
+        <section>
+            <h2>NFL Mock Draft</h2>
+            <p class="subtitle" id="mock-draft-subtitle">
+                First-round projections, team-by-team boards, and accuracy after the real draft.
+            </p>
+            <p class="subtitle" id="mock-draft-status">Loading mock draft...</p>
+
+            <div id="mock-draft-error" class="mock-draft-message" hidden></div>
+
+            <div id="mock-draft-controls" class="filter-controls" hidden>
+                <div class="team-filter">
+                    <label for="mock-draft-version">Mock draft version</label>
+                    <select id="mock-draft-version" aria-label="Select mock draft version"></select>
+                </div>
+            </div>
+
+            <div class="stat-tabs" id="mock-draft-tabs" hidden>
+                <button class="stat-tab active" data-category="board" aria-label="View mock draft board">Mock Draft</button>
+                <button class="stat-tab" data-category="teams" aria-label="View picks by team">By Team</button>
+                <button class="stat-tab" data-category="accuracy" aria-label="View mock draft accuracy">Accuracy</button>
+            </div>
+
+            <div id="board-section" class="stat-section active">
+                <h3>Round 1 Board</h3>
+                <div class="table-container">
+                    <table id="mock-draft-board" role="table" aria-label="Mock draft first-round board">
+                        <thead>
+                            <tr>
+                                <th>Pick</th>
+                                <th>Team</th>
+                                <th>Player</th>
+                                <th>Pos</th>
+                                <th>School</th>
+                                <th>Reason</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="6" class="loading">Loading mock draft...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="teams-section" class="stat-section">
+                <h3>By Team</h3>
+                <p class="subtitle">Each club’s projected first-round pick or picks from the selected version.</p>
+                <div id="mock-draft-teams" class="mock-draft-team-grid">
+                    <p class="loading">Loading team boards...</p>
+                </div>
+            </div>
+
+            <div id="accuracy-section" class="stat-section">
+                <h3>Accuracy</h3>
+                <div id="mock-draft-accuracy">
+                    <p class="loading">Loading accuracy...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 NFL Stats Dashboard. All rights reserved.</p>
+            <p>Data sourced from publicly available NFL statistics. Not affiliated with the NFL. Mock draft projections are for entertainment purposes only.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top" title="Scroll to top">
+        ↑
+    </button>
+
+    <script src="scripts/mock-draft.js"></script>
+    <script src="mock-draft-page.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

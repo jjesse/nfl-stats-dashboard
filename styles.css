@@ -1246,3 +1246,165 @@ select:focus {
     color: #666;
     white-space: nowrap;
 }
+
+/* ==========================================
+   Mock Draft Page Styles
+   ========================================== */
+
+.mock-draft-message {
+    margin: 1rem 0 1.5rem;
+    padding: 1.25rem;
+    background-color: #f0f4f8;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 4px;
+}
+
+.mock-draft-message h4 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+#mock-draft-controls[hidden],
+#mock-draft-tabs[hidden] {
+    display: none;
+}
+
+#mock-draft-controls label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.mock-draft-team {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.mock-draft-logo {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.mock-draft-via {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    background: rgba(1, 51, 105, 0.1);
+    color: var(--primary-color);
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.mock-draft-reason {
+    color: #444;
+    font-size: 0.9rem;
+}
+
+.mock-draft-team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.mock-draft-team-card {
+    background: var(--bg-white);
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: var(--shadow);
+    border-top: 4px solid var(--accent-color);
+}
+
+.mock-draft-team-card-title {
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    background: none;
+    padding: 0;
+}
+
+.mock-draft-team-card h4 {
+    margin: 0.5rem 0 0.35rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--primary-color);
+}
+
+.mock-draft-team-pick {
+    margin-bottom: 0.65rem;
+}
+
+.mock-draft-pos,
+.mock-draft-school {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.mock-draft-empty {
+    color: #666;
+    font-style: italic;
+    margin: 0;
+}
+
+.mock-draft-actual-block {
+    margin-top: 0.75rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.mock-draft-trade {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.mock-draft-result {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.mock-draft-result-exact {
+    background: rgba(40, 167, 69, 0.16);
+    color: #1e7a34;
+}
+
+.mock-draft-result-team {
+    background: rgba(1, 51, 105, 0.12);
+    color: #013369;
+}
+
+.mock-draft-result-round {
+    background: rgba(255, 182, 18, 0.22);
+    color: #8a5a00;
+}
+
+.mock-draft-result-miss {
+    background: rgba(158, 158, 158, 0.18);
+    color: #555;
+}
+
+#mock-draft-board td:nth-child(n+3),
+#mock-draft-board th:nth-child(n+3) {
+    text-align: left;
+}
+
+#mock-draft-accuracy-table td:nth-child(n+3),
+#mock-draft-accuracy-table th:nth-child(n+3) {
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .mock-draft-team-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,303 @@
+{
+  "year": 2027,
+  "round": 1,
+  "versions": [
+    {
+      "id": "2027-01-02",
+      "label": "Early look (Jan 2)",
+      "published": "2027-01-02",
+      "author": "Research",
+      "final": false,
+      "picks": [
+        {
+          "pick": 1,
+          "team": "MIA",
+          "original_team": "MIA",
+          "player": "Drew Mestemaker",
+          "position": "QB",
+          "school": "Oklahoma State",
+          "reason": "Top need at 1-14; insiders and markets (Kalshi 60%) point to a QB"
+        },
+        {
+          "pick": 2,
+          "team": "TEN",
+          "original_team": "TEN",
+          "player": "Jeremiah Smith",
+          "position": "WR",
+          "school": "Ohio State",
+          "reason": "Best player in the class falls to them"
+        },
+        {
+          "pick": 3,
+          "team": "LAC",
+          "original_team": "LAC",
+          "player": "Colin Simmons",
+          "position": "EDGE",
+          "school": "Texas",
+          "reason": "Mack and Tuipulotu are pending free agents"
+        },
+        {
+          "pick": 4,
+          "team": "NYJ",
+          "original_team": "IND",
+          "player": "CJ Carr",
+          "position": "QB",
+          "school": "Notre Dame",
+          "reason": "Jets' quarterback, and he has already declared"
+        },
+        {
+          "pick": 5,
+          "team": "PHI",
+          "original_team": "PHI",
+          "player": "Leonard Moore",
+          "position": "CB",
+          "school": "Notre Dame",
+          "reason": "Riq Woolen may leave in free agency; top-3 talent on boards"
+        },
+        {
+          "pick": 6,
+          "team": "ARI",
+          "original_team": "ARI",
+          "player": "Austin Simmons",
+          "position": "QB",
+          "school": "Missouri",
+          "reason": "Quarterback is Arizona's biggest need"
+        },
+        {
+          "pick": 7,
+          "team": "ATL",
+          "original_team": "ATL",
+          "player": "Dylan Stewart",
+          "position": "EDGE",
+          "school": "South Carolina",
+          "reason": "Value this late in the top 10"
+        },
+        {
+          "pick": 8,
+          "team": "NYJ",
+          "original_team": "DAL",
+          "player": "Xavier Gilliam",
+          "position": "DT",
+          "school": "Tennessee",
+          "reason": "Defensive line is a top need"
+        },
+        {
+          "pick": 9,
+          "team": "NO",
+          "original_team": "NO",
+          "player": "Will Echoles",
+          "position": "DL",
+          "school": "Ole Miss",
+          "reason": "Cam Jordan's contract is up"
+        },
+        {
+          "pick": 10,
+          "team": "BAL",
+          "original_team": "BAL",
+          "player": "Jordan Seaton",
+          "position": "OT",
+          "school": "LSU",
+          "reason": "Best tackle on most boards"
+        },
+        {
+          "pick": 11,
+          "team": "HOU",
+          "original_team": "HOU",
+          "player": "Zereoue Williams",
+          "position": "OT",
+          "school": "Utah",
+          "reason": "Tackle is their biggest need"
+        },
+        {
+          "pick": 12,
+          "team": "TB",
+          "original_team": "TB",
+          "player": "Charlie Becker",
+          "position": "WR",
+          "school": "Indiana",
+          "reason": "Set Indiana's single-season receiving record; value at 12"
+        },
+        {
+          "pick": 13,
+          "team": "LV",
+          "original_team": "LV",
+          "player": "Ashton Hampton",
+          "position": "CB",
+          "school": "Clemson",
+          "reason": "Corner is a need"
+        },
+        {
+          "pick": 14,
+          "team": "NYJ",
+          "original_team": "NYJ",
+          "player": "Chris Cole",
+          "position": "LB",
+          "school": "Georgia",
+          "reason": "Third Jets pick goes to linebacker"
+        },
+        {
+          "pick": 15,
+          "team": "WAS",
+          "original_team": "WAS",
+          "player": "Ellis Robinson IV",
+          "position": "CB",
+          "school": "Georgia",
+          "reason": "Corner is their top need"
+        },
+        {
+          "pick": 16,
+          "team": "CLE",
+          "original_team": "CLE",
+          "player": "Darian Mensah",
+          "position": "QB",
+          "school": "Miami (FL)",
+          "reason": "Deshaun Watson's contract is up"
+        },
+        {
+          "pick": 17,
+          "team": "CLE",
+          "original_team": "LAR",
+          "player": "Boubacar Traore",
+          "position": "EDGE",
+          "school": "Notre Dame",
+          "reason": "Fills the pass-rush hole after the Garrett trade"
+        },
+        {
+          "pick": 18,
+          "team": "DAL",
+          "original_team": "GB",
+          "player": "KJ Bolden",
+          "position": "S",
+          "school": "Georgia",
+          "reason": "Safety need; Malik Hooker may leave"
+        },
+        {
+          "pick": 19,
+          "team": "NE",
+          "original_team": "NE",
+          "player": "Trevor Lauck",
+          "position": "OT",
+          "school": "Iowa",
+          "reason": "Can play guard right away"
+        },
+        {
+          "pick": 20,
+          "team": "PIT",
+          "original_team": "PIT",
+          "player": "Kelley Jones",
+          "position": "CB",
+          "school": "Mississippi State",
+          "reason": "Corner is their top need"
+        },
+        {
+          "pick": 21,
+          "team": "KC",
+          "original_team": "KC",
+          "player": "Trey'Dez Green",
+          "position": "TE",
+          "school": "LSU",
+          "reason": "Travis Kelce's successor"
+        },
+        {
+          "pick": 22,
+          "team": "SEA",
+          "original_team": "SEA",
+          "player": "Yhonzae Pierre",
+          "position": "EDGE",
+          "school": "Alabama",
+          "reason": "EDGE is their top need"
+        },
+        {
+          "pick": 23,
+          "team": "MIN",
+          "original_team": "MIN",
+          "player": "Trinidad Chambliss",
+          "position": "QB",
+          "school": "Ole Miss",
+          "reason": "Kyler Murray's contract is up; Chambliss has declared"
+        },
+        {
+          "pick": 24,
+          "team": "DET",
+          "original_team": "DET",
+          "player": "Jadan Baugh",
+          "position": "RB",
+          "school": "Florida",
+          "reason": "Running back is a listed need; best back in the class"
+        },
+        {
+          "pick": 25,
+          "team": "NYG",
+          "original_team": "NYG",
+          "player": "A.J. Holmes Jr.",
+          "position": "DL",
+          "school": "Texas Tech",
+          "reason": "Defensive line is their top need"
+        },
+        {
+          "pick": 26,
+          "team": "CAR",
+          "original_team": "CAR",
+          "player": "Trevor Goosby",
+          "position": "OT",
+          "school": "Texas",
+          "reason": "Both starting tackles are free agents"
+        },
+        {
+          "pick": 27,
+          "team": "CIN",
+          "original_team": "CIN",
+          "player": "Kyngstonn Viliamu-Asa",
+          "position": "LB",
+          "school": "Notre Dame",
+          "reason": "Linebacker need"
+        },
+        {
+          "pick": 28,
+          "team": "PHI",
+          "original_team": "JAX",
+          "player": "Lance Heard",
+          "position": "OT",
+          "school": "Kentucky",
+          "reason": "Could start inside at guard"
+        },
+        {
+          "pick": 29,
+          "team": "DEN",
+          "original_team": "DEN",
+          "player": "Jamari Johnson",
+          "position": "TE",
+          "school": "Oregon",
+          "reason": "Evan Engram's contract is up"
+        },
+        {
+          "pick": 30,
+          "team": "TEN",
+          "original_team": "CHI",
+          "player": "Princewill Umanmielen",
+          "position": "EDGE",
+          "school": "LSU",
+          "reason": "Pass rush after taking Smith"
+        },
+        {
+          "pick": 31,
+          "team": "SF",
+          "original_team": "SF",
+          "player": "Nick Marsh",
+          "position": "WR",
+          "school": "Indiana",
+          "reason": "Deebo Samuel's contract is up"
+        },
+        {
+          "pick": 32,
+          "team": "BUF",
+          "original_team": "BUF",
+          "player": "Ty Benefield",
+          "position": "S",
+          "school": "LSU",
+          "reason": "Safety is their top need"
+        }
+      ]
+    }
+  ]
+}
