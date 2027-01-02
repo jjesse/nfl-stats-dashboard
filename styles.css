@@ -1264,6 +1264,11 @@ select:focus {
     color: var(--primary-color);
 }
 
+#mock-draft-controls[hidden],
+#mock-draft-tabs[hidden] {
+    display: none;
+}
+
 #mock-draft-controls label {
     display: block;
     margin-bottom: 0.35rem;
