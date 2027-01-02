@@ -277,18 +277,26 @@ async function populateMockDraftPage() {
 
     const actualProblems = loaded.actual ? MD.validateActualDraft(loaded.actual) : [];
     const actual = loaded.actual && actualProblems.length === 0 ? loaded.actual : null;
+    const actualUnavailable = !loaded.actual || actualProblems.length > 0;
 
     const render = () => {
         const version = versions.find(v => v.id === select.value) || defaultVersion;
         if (status) {
-            const actualNote = MD.hasActualPicks(actual)
-                ? 'Actual first-round results are available.'
-                : 'Actual results will appear after the April 22-24 draft.';
+            const actualNote = actualUnavailable
+                ? 'Actual draft results are unavailable: the results file is missing or invalid.'
+                : MD.hasActualPicks(actual)
+                    ? 'Actual first-round results are available.'
+                    : 'Actual results will appear after the April 22-24 draft.';
             status.textContent = `${version.label} · ${version.author} · published ${version.published}. ${actualNote}`;
         }
         renderBoard(version);
         renderTeams(version, MD.hasActualPicks(actual) ? actual : null);
-        renderAccuracy(loaded.data, actual);
+        if (actualUnavailable) {
+            const accuracy = document.getElementById('mock-draft-accuracy');
+            if (accuracy) accuracy.innerHTML = '<div class="mock-draft-message"><h4>Actual draft results unavailable</h4><p>The actual-results file is missing or invalid.</p></div>';
+        } else {
+            renderAccuracy(loaded.data, actual);
+        }
     };
 
     if (select) select.addEventListener('change', render);
