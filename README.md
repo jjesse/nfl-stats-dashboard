@@ -24,6 +24,7 @@ The NFL Stats Dashboard provides an easy-to-navigate interface for accessing com
   - Special teams (kickers, punters, returners)
 - **League Leaders**: Consolidated summary of top performers across all categories
 - **Playoff Picture**: Current playoff seeding based on standings ("If playoffs started today")
+- **Mock Draft**: First-round projections with version history, team-by-team boards, and accuracy scoring after the real draft
 - **Predictions Model**: Weighted efficiency projections with win probabilities, key drivers, and legacy fallback
 - **Automated Updates**: Data refreshes automatically every Tuesday at 6 AM EST via GitHub Actions
 
@@ -122,6 +123,8 @@ nfl-stats-dashboard/
 ├── special-teams.html      # Special teams (kickers, punters, returners)
 ├── league-leaders.html     # League-wide leaders summary dashboard
 ├── playoff-picture.html    # Current playoff seeding and bracket
+├── mock-draft.html         # First-round mock draft, team boards, and accuracy
+├── mock-draft-page.js      # Mock draft page rendering
 ├── about.html              # About page with project info
 ├── styles.css              # Main stylesheet with responsive design (800+ lines)
 ├── app.js                  # JavaScript for data handling and interactivity (1400+ lines)
@@ -130,7 +133,9 @@ nfl-stats-dashboard/
 │   └── workflows/
 │       └── update-data.yml # GitHub Actions workflow for automated updates
 ├── scripts/
-│   └── fetch-data.js       # Node.js script to fetch NFL data from ESPN API
+│   ├── fetch-data.js       # Node.js script to fetch NFL data from ESPN API
+│   ├── mock-draft.js       # Mock draft validation, version selection, and accuracy scoring
+│   └── validate-mock-draft.js
 ├── data/                   # JSON data files (auto-updated by GitHub Actions)
 │   ├── schedule.json
 │   ├── standings.json
@@ -138,13 +143,90 @@ nfl-stats-dashboard/
 │   ├── advanced-metrics.json # Normalized team efficiency metrics for predictions
 │   ├── player-stats.json
 │   ├── odds.json           # Betting odds (requires GitHub Secret setup)
-│   └── metadata.json
+│   ├── metadata.json
+│   └── mock-draft/
+│       ├── 2027.json       # Versioned first-round mock drafts
+│       └── 2027-actual.json # Real first-round results (empty until the draft)
 ├── README.md               # This file
 ├── TODO.md                 # Development roadmap (58% complete)
 ├── TESTING.md              # Testing guide and instructions
 ├── GITHUB_SECRETS_SETUP.md # Guide for setting up betting odds API key
 ├── API_STATUS.md           # API integration status and details
 └── project_description.md  # Original project requirements
+```
+
+## 📝 Mock Draft Data Format
+
+The Mock Draft page reads static JSON from `data/mock-draft/`. A data writer can add a new draft year by creating the two files below; the page loads the newest year it finds, starting from 2027.
+
+### `data/mock-draft/2027.json`
+
+Versioned first-round mock. **Append** a new object to `versions` for each update. Do not rewrite or delete earlier versions.
+
+```json
+{
+  "year": 2027,
+  "round": 1,
+  "versions": [
+    {
+      "id": "2027-01-02",
+      "label": "Early look (Jan 2)",
+      "published": "2027-01-02",
+      "author": "Research",
+      "final": false,
+      "picks": [
+        {
+          "pick": 1,
+          "team": "MIA",
+          "original_team": "MIA",
+          "player": "Drew Mestemaker",
+          "position": "QB",
+          "school": "Oklahoma State",
+          "reason": "Top need at 1-14; insiders and markets (Kalshi 60%) point to a QB"
+        }
+      ]
+    }
+  ]
+}
+```
+
+Rules for writers:
+
+- Each version must contain **32 picks**, numbered **1–32**, with unique pick numbers and unique player names.
+- `team` is the club that makes the pick. `original_team` is the club that originally owned it. When they differ, the board shows a **via X** note.
+- Team codes are standard NFL abbreviations: `ARI ATL BAL BUF CAR CHI CIN CLE DAL DEN DET GB HOU IND JAX KC LAC LAR LV MIA MIN NE NO NYG NYJ PHI PIT SEA SF TB TEN WAS`. Use **`WAS`** for Washington (`WSH` is accepted as an alias).
+- `final: true` marks the version that is scored. The January 30 run should be appended as a new version with `"final": true`. Only one version should be final.
+- The version picker defaults to the final version when one exists, otherwise the latest `published` date.
+- Required pick fields: `pick`, `team`, `original_team`, `player`, `position`, `school`, `reason`.
+
+### `data/mock-draft/2027-actual.json`
+
+Real first-round results. Keep `"picks": []` until the draft (April 22–24, 2027). After the draft, write all 32 picks with the same shape as mock picks (`pick`, `team`, `original_team`, `player`, `position`, `school`) plus optional `trade_note`. `reason` is not required.
+
+```json
+{
+  "year": 2027,
+  "round": 1,
+  "picks": []
+}
+```
+
+Accuracy is computed in the browser by comparing the **final** mock version to this file:
+
+| Result | Meaning | Points |
+| --- | --- | --- |
+| Exact | Same player at the same pick | 3 |
+| Right team | Player went to the projected team at another pick | 2 |
+| In round 1 | Player went in round 1 to a different team | 1 |
+| Miss | Player was not taken in round 1 | 0 |
+
+Player-name matching is case-insensitive. Keep spellings identical between the mock and the actual file. While `picks` is empty, the Accuracy view shows “Results after the April 22-24 draft”.
+
+Validate locally with:
+
+```bash
+node --test scripts/mock-draft.test.js
+node scripts/validate-mock-draft.js
 ```
 
 ## 🎨 Design Details

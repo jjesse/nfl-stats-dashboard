@@ -576,6 +576,13 @@ document.addEventListener('DOMContentLoaded', async function() {
         makeTableSortable('predictions-table');
         makeTableSortable('predicted-records-table');
     }
+
+    // Check if we're on the mock draft page
+    if (document.getElementById('mock-draft-board')) {
+        initializeStatTabs();
+        await populateMockDraftPage();
+        makeTableSortable('mock-draft-board');
+    }
 });
 
 /**
