@@ -18,6 +18,8 @@ jobs:
           node-version: '18'
       - name: Unit tests (validate-odds)
         run: node --test scripts/validate-odds.test.js
+      - name: Unit tests (schedule week)
+        run: node --test scripts/nfl-week.test.js
       - name: Unit tests (mock-draft)
         run: node --test scripts/mock-draft.test.js
       - name: Validate data/ files

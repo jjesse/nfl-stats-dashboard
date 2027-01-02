@@ -64,42 +64,18 @@ function getCurrentNFLScheduleSeason() {
 }
 
 /**
- * Calculate the current NFL week based on the current date
- * The NFL regular season runs from Week 1 (early September) to Week 18 (early January)
- * @returns {number} Current NFL week (1-18 for regular season, 18 for playoffs/offseason)
+ * Fallback current NFL week used until saved schedule data is loaded.
+ * The schedule page replaces this with NFLWeek.getDefaultScheduleWeek().
+ * @returns {number} Current NFL week (1-18)
  */
 function getCurrentNFLWeek(seasonYear = getCurrentNFLSeason()) {
-    const now = new Date();
-    
-    // NFL regular season typically starts the first Thursday after Labor Day (first Monday in September)
-    // For simplicity, we'll use a fixed start date in early September
-    // This should be updated each year, but will work for most cases
-    const seasonStart = new Date(`${seasonYear}-09-04T00:00:00-04:00`); // Early September EDT
-    const regularSeasonEnd = new Date(`${seasonYear + 1}-01-10T23:59:59-05:00`); // Early January EST
-    
-    // If before season starts, return 1 (show Week 1 games)
-    if (now < seasonStart) {
-        console.log('Before season start - defaulting to Week 1');
-        return 1;
+    if (typeof getDefaultScheduleWeek === 'function' && Array.isArray(window.__NFL_SCHEDULE__)) {
+        return getDefaultScheduleWeek(window.__NFL_SCHEDULE__, new Date(), seasonYear);
     }
-    
-    // If after regular season ends, return 18 (show final week or playoffs)
-    if (now > regularSeasonEnd) {
-        console.log('After regular season - defaulting to Week 18');
-        return 18;
-    }
-    
-    // Calculate weeks since season start
-    // Each week is 7 days, starting Thursday
-    const millisecondsPerWeek = 7 * 24 * 60 * 60 * 1000;
-    const timeSinceStart = now - seasonStart;
-    const weeksSinceStart = Math.floor(timeSinceStart / millisecondsPerWeek);
-    
-    // Week number is 1-based (Week 1, Week 2, etc.)
-    const currentWeek = Math.min(weeksSinceStart + 1, 18);
-    
-    console.log(`Current NFL week calculated: ${currentWeek}`);
-    return currentWeek;
+    // Until schedule.json is loaded, keep Week 1 rather than a fixed Sept 4 offset
+    // that can jump to Week 18 while Week 17 games are still unplayed.
+    console.log(`Current NFL week fallback for ${seasonYear}: 1`);
+    return 1;
 }
 
 const API_CONFIG = {

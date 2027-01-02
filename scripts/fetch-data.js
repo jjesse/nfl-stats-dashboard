@@ -10,6 +10,7 @@
 const https = require('https');
 const fs = require('fs');
 const path = require('path');
+const { getDefaultScheduleWeek } = require('./nfl-week.js');
 
 // TLS certificate verification must remain enabled.
 
@@ -64,40 +65,20 @@ function getCurrentNFLScheduleSeason() {
 }
 
 /**
- * Calculate the current NFL week based on the current date
- * The NFL regular season runs from Week 1 (early September) to Week 18 (early January)
- * @returns {number} Current NFL week (1-18 for regular season, 18 for playoffs/offseason)
+ * Current NFL week from saved schedule data when available.
+ * Falls back to Week 1 before any schedule has been stored.
+ * @returns {number} Current NFL week (1-18)
  */
-function getCurrentNFLWeek(seasonYear = getCurrentNFLSeason()) {
-    const now = new Date();
-    
-    // NFL regular season typically starts the first Thursday after Labor Day (first Monday in September)
-    // For simplicity, we'll use a fixed start date in early September
-    // This should be updated each year, but will work for most cases
-    const seasonStart = new Date(`${seasonYear}-09-04T00:00:00-04:00`); // Early September EDT
-    const regularSeasonEnd = new Date(`${seasonYear + 1}-01-10T23:59:59-05:00`); // Early January EST
-    
-    // If before season starts, return 1 (show Week 1 games)
-    if (now < seasonStart) {
-        console.log('Before season start - defaulting to Week 1');
-        return 1;
+function getCurrentNFLWeek(seasonYear = getCurrentNFLSeason(), schedule = null) {
+    let events = schedule;
+    if (!events) {
+        try {
+            events = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'schedule.json'), 'utf8'));
+        } catch (error) {
+            events = [];
+        }
     }
-    
-    // If after regular season ends, return 18 (show final week or playoffs)
-    if (now > regularSeasonEnd) {
-        console.log('After regular season - defaulting to Week 18');
-        return 18;
-    }
-    
-    // Calculate weeks since season start
-    // Each week is 7 days, starting Thursday
-    const millisecondsPerWeek = 7 * 24 * 60 * 60 * 1000;
-    const timeSinceStart = now - seasonStart;
-    const weeksSinceStart = Math.floor(timeSinceStart / millisecondsPerWeek);
-    
-    // Week number is 1-based (Week 1, Week 2, etc.)
-    const currentWeek = Math.min(weeksSinceStart + 1, 18);
-    
+    const currentWeek = getDefaultScheduleWeek(events, new Date(), seasonYear);
     console.log(`Current NFL week calculated: ${currentWeek}`);
     return currentWeek;
 }
@@ -202,6 +183,7 @@ async function fetchSchedule() {
     }
     
     console.log(`Total games fetched: ${allGames.length}`);
+    console.log(`Current NFL week from fetched schedule: ${getDefaultScheduleWeek(allGames, new Date(), year)}`);
     return allGames;
 }
 

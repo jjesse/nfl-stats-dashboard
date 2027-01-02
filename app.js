@@ -138,11 +138,27 @@ async function populateScheduleTable() {
 
     try {
         const allGames = [];
-        // Use the dynamically calculated current week from API_CONFIG (defined in api.js)
-        const currentWeek = typeof API_CONFIG !== 'undefined' ? API_CONFIG.currentWeek : 1;
         const currentScheduleSeason = typeof API_CONFIG !== 'undefined'
             ? (API_CONFIG.currentScheduleSeason || API_CONFIG.currentSeason)
             : now.getFullYear();
+        // Default week comes from saved schedule status/dates, not a fixed season-start offset.
+        let currentWeek = typeof API_CONFIG !== 'undefined' ? API_CONFIG.currentWeek : 1;
+        try {
+            const scheduleResponse = await fetch('data/schedule.json', { cache: 'no-cache' });
+            if (scheduleResponse.ok) {
+                const scheduleEvents = await scheduleResponse.json();
+                const resolveWeek = (typeof NFLWeek !== 'undefined' && NFLWeek.getDefaultScheduleWeek)
+                    || (typeof getDefaultScheduleWeek === 'function' ? getDefaultScheduleWeek : null);
+                if (resolveWeek) {
+                    currentWeek = resolveWeek(scheduleEvents, now, currentScheduleSeason);
+                    if (typeof API_CONFIG !== 'undefined') {
+                        API_CONFIG.currentWeek = currentWeek;
+                    }
+                }
+            }
+        } catch (error) {
+            console.warn('Could not resolve current schedule week from saved data:', error.message);
+        }
         const finalWeek = 18; // Regular season ends at week 18
         const currentSeasonLabel = `${currentScheduleSeason}-${String(currentScheduleSeason + 1).slice(-2)}`;
         
